@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# binary dependencies (python tools/fetch_deps.py)
+ffmpeg/
+models/
+
+# build output
+_build/
+dist/
+*.zip
+
+# runtime data written next to the app
+settings.ini
+media/
+cache/
+projects/
+autosave.hfp
+error_log.txt
